@@ -16,7 +16,7 @@ For this example we will use $HOME/Documents/comixed as the library's location. 
 To create the container locally, use the following command line:
 
 ```
-$ docker run -it -p 7171:7171/tcp -v $HOME/Documents/comixed/library:/comic_dir -v $HOME/Documents/comixed/database:/root/.comixed comixed/comixed:latest
+$ docker run -it -p 7171:7171/tcp -v $HOME/Documents/comixed/library:/library -v $HOME/Documents/comixed/database:/root/.comixed comixed/comixed:latest
 ```
 
 You will find several new files in the database subdirectory. These are the files for the embedded database CX uses to manage your comics. It also contains the cache directory for images as well as other files.
@@ -27,6 +27,6 @@ To import new comics:
 
 1. copy the files into the $HOME/Documents/comixed/library/incoming directory,
 1. go to the **Import Comics** page in ComiXed, and
-1. enter **/comic_dir/incoming** as the directory to search.
+1. enter **/library/incoming** as the directory to search.
 
 ComiXed will then load and return the new comics. You can then [import those files](Importing_Comics) and [consolidate your library](Conslidation) as normal.
