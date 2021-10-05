@@ -2,7 +2,7 @@
 
 This page describes how to scrape comics, either individual or in a batch.
 
-## What Is "Scraping"?
+## What Is Scraping?
 
 Scraping a comic is the process by which details (metadata) for a comic is retrieved from a source and associating that data with a comic.
 
