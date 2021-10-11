@@ -2,17 +2,17 @@
 
 This page describes how to scrape comics, either individual or in a batch.
 
-## What Is Scraping?
+# What Is Scraping?
 
 Scraping a comic is the process by which details (metadata) for a comic is retrieved from a source and associating that data with a comic.
 
 One of the most popular sites for comic metadata is [ComicVine](https://comicvine.gamespot.com/). Their database holds a LOT of data, and they expose that data via a the web. ComiXed leverages their data to allow administrators to update each comic in their library with the most up to date details available.
 
-## ComicVine API Key
+# ComicVine API Key
 
 In order to scrape comics using ComicVine's APIs, you will need to get an API key. To get one, go [here](https://comicvine.gamespot.com/api/).
 
-## Scraping Single Comics
+# Scraping Single Comics
 
 To scrape a single comic, you need to:
 
@@ -28,7 +28,7 @@ Clicking on a row will download the cover and present it to you for comparison t
 
 You can cancel scraping by clicking on the **Stop Scraping** button in the toolbar at any point prior without affecting any data.
 
-## Scraping Multiple Comics
+# Scraping Multiple Comics
 
 To scrape multiple comics, you need to:
 
