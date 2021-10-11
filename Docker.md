@@ -3,7 +3,7 @@ The Docker image hides away the code for ComiXed, allowing you to treat it like 
 
 So when you're setting up your environment, the best practice is to pick a directory on your computer to be dedicated to your library.
 
-## Creating The Directories To Use
+# Creating The Directories To Use
 
 For this example we will use $HOME/Documents/comixed as the library's location. So we'll want to create the following directories:
 
@@ -11,7 +11,7 @@ For this example we will use $HOME/Documents/comixed as the library's location. 
  * **$HOME/Documents/comixed/database** - this is where ComiXed will create it's database, and
  * **$HOME/Documents/comixed/library/incoming** - this is where you will place comics to import into your library.
 
-## Launching The Docker Container
+# Launching The Docker Container
 
 To create the container locally, use the following command line:
 
@@ -21,7 +21,7 @@ $ docker run -it -p 7171:7171/tcp -v $HOME/Documents/comixed/library:/library -v
 
 You will find several new files in the database subdirectory. These are the files for the embedded database CX uses to manage your comics. It also contains the cache directory for images as well as other files.
 
-## Importing Comics Into The Library
+# Importing Comics Into The Library
 
 To import new comics:
 
