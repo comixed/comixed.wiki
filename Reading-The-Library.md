@@ -2,13 +2,13 @@
 
 As is stated elsewhere, ComiXed is not a comic reader. But you CAN use your iPad or other device to read your library using [OPDS](https://en.wikipedia.org/wiki/Open_Publication_Distribution_System).
 
-## What Readers Can I Use?
+# What Readers Can I Use?
 
 ComiXed has been tested with the following list of comic reader applications:
 
  * [Chunky](http://chunkyreader.com/)
 
-## Connecting My Device To My Library
+# Connecting My Device To My Library
 
 To connect your device to your ComiXed server, you need to know:
 
@@ -27,7 +27,7 @@ The URL you will use when configuring your read app is:
 
 where **$HOSTNAME** is the hostname or IP address and **$POST** is the port.
 
-## Navigating The Library
+# Navigating The Library
 
 The top level of the OPDS feed will be a link to the entire library.
 
