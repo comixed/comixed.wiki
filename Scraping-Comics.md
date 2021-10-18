@@ -14,7 +14,9 @@ In order to scrape comics using ComicVine's APIs, you will need to get an API ke
 
 # Scraping Single Comics
 
-To scrape a single comic, you need to:
+## Without A ComicVine ID
+
+The first time you attempt to scrape a comic, it like will not have an associated ComicVine ID. To scrape the comic, you need to:
 
 1. go to that comic's details page,
 1. go to to **Edit Details** tab for that comic, and to then
@@ -27,6 +29,14 @@ After pressing the scraping button, ComiXed will go to ComicVine and download a 
 Clicking on a row will download the cover and present it to you for comparison to your comic. Once you've found the correct entry, clicking the **Accept** button will update your database for that comic with all of the known data from ComicVine.
 
 You can cancel scraping by clicking on the **Stop Scraping** button in the toolbar at any point prior without affecting any data.
+
+## With A ComicVine ID
+
+After the first time you've scraped a comic, or if you know the ComicVine ID for a comic, you can scrape it directly without having to first search for the appropriate volume or issue.
+
+If the ComicVine ID is already present, you can skip this step. If it is not, and you know it, you can enter the value (it's a 6-digit number) into the **ComicVine ID** field on the comic editing tab.
+
+With the ID present, the **Scrape using the ComicVine ID** button is enabled in the toolbar. After confirming the action, this will scrape the comic details without any further user interaction.
 
 # Scraping Multiple Comics
 
