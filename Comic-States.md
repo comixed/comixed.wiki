@@ -10,6 +10,7 @@ stateDiagram-v2
    STABLE --> CHANGED: metadata changed
    STABLE --> CHANGED: page state changed
    CHANGED --> STABLE: metadata updated in comic
+   CHANGED --> STABLE: comic archive recreated
    STABLE --> DELETED: marked for deletion
    CHANGED --> DELETED: marked for deletion
    DELETED --> CHANGED: unmarked for deletion
