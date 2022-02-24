@@ -60,6 +60,19 @@ Then, when scraping a comic, the source can be selected. When the scraping is pe
 
 A comic can only be associated with **one** source at a time for its metadata.
 
+## Configuring A Metadata Source
+
+By default, ComiXed comes with support for the ComicVine metadata source. But others can be be installed using the following steps:
+
+1. Stop the ComiXed server if it's running.
+1. Copy the new metadata source JAR file into the library directory.
+1. Restart the ComiXed server.
+1. Log into the application as an admin user,
+1. go to the **Configuration** page,
+1. click on the **Metadata Sources** tab,
+1. expand the properties for a source, then
+1. click **Save**.
+
 ## Scraping A Single Comic
 
 1. Go to a comic's details page,
