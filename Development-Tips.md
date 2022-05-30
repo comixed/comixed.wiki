@@ -3,7 +3,7 @@
 ### Identify Records By Processing State
 
 ```
-select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, Consolidating, Recreating, count(*) as Instance from Comics group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, Consolidating, Recreating;
+select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, Consolidating, Recreating, count(*) as Instance from ComicBooks group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, Consolidating, Recreating;
 ```
 
 Shows all Comics records grouped by the various flags used for batch processing.
