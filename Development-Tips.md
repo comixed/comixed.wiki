@@ -11,7 +11,7 @@ Shows all Comics records grouped by the various flags used for batch processing.
 Additionally, to identify Comics rows that have had their associated ComicFileDetails record created, use:
 
 ```
-select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from Comics where Id in (select ComicId from ComicFileDetails) group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
+select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from ComicBooks where Id in (select ComicBookId from ComicFileDetails) group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
 ```
 
 ### Records That Failed During Processing
@@ -19,5 +19,5 @@ select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count
 To identify records that did not have their contents loaded, use:
 
 ```
-select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from Comics where Id in (select ComicId from ComicFileDetails) group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
+select ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from ComicBooks where Id in (select ComicBookId from ComicFileDetails) group by ComicState, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
 ```
