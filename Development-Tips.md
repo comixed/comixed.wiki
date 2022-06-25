@@ -19,5 +19,5 @@ select ComicState, CreateMetadataSource, FileContentsLoaded, BlockedPagesMarked,
 To identify records that did not have their contents loaded, use:
 
 ```
-select ComicState, CreateMetadataSource, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from ComicBooks where Id in (select ComicBookId from ComicFileDetails) group by ComicState, CreateMetadataSource, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
+select ComicState, CreateMetadataSource, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata, count(*) as Instance from ComicBooks where Id not in (select ComicBookId from ComicFileDetails) group by ComicState, CreateMetadataSource, FileContentsLoaded, BlockedPagesMarked, UpdateMetadata;
 ```
