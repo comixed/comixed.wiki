@@ -26,7 +26,7 @@ When you start ComiXed use the **-C** option to enable the H2 console, as follow
 
 From your browser, navigate to ```http://localhost:7171/dbconsole``` (replace the hostname with the name of the server running ComiXed if necessary). You should see a screen similar to this:
 
-<img width="470" alt="Screen Shot 2022-06-25 at 7 52 16 AM" src="https://user-images.githubusercontent.com/61601/175772390-8959b362-735a-4595-81fa-fd6fd7851660.png">
+<img width="414" alt="Screen Shot 2022-06-25 at 8 19 31 AM" src="https://user-images.githubusercontent.com/61601/175773181-1377ed72-c286-46d5-916f-91c40f706bfa.png">
 
 Leave the default username as **sa** and the password as blank. Click on **Test Connection**, which should return **Test successful** if all is working correctly.
 
