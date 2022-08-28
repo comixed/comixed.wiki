@@ -64,3 +64,10 @@ To scrape multiple comics, you need to:
 
 This process only differs from scraping a single comic in that it shows you what comics have yet to be processed. Otherwise, the interaction is identical.
 
+# Metadata Update Process
+
+ComiXed has the ability to **batch update** the metadata in comics. With this process, comic books **that have an associated metadata source and reference id** can have their metadata updated in a batch process. This process runs in the background on the server and is initiated by an administrator.
+
+## Initiating The Process
+
+To begin this process, simply select one or more comic books from any page. Then go to the side navigation bar and select the **Update Metadata Process** link. In the toolbar for this page there is a start button. Clicking this button, then confirming starting the process, will kick off on the server a batch process. This process will take each comic selected *that has a metadata source and reference id* and attempts to retrieve the updated metadata for that comic. If successful, it updates the comic book in the database.
