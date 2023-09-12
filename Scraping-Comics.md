@@ -71,3 +71,11 @@ ComiXed has the ability to **batch update** the metadata in comics. With this pr
 ## Initiating The Process
 
 To begin this process, simply select one or more comic books from any page. Then go to the side navigation bar and select the **Update Metadata Process** link. In the toolbar for this page there is a start button. Clicking this button, then confirming starting the process, will kick off on the server a batch process. This process will take each comic selected *that has a metadata source and reference id* and attempts to retrieve the updated metadata for that comic. If successful, it updates the comic book in the database.
+
+## External Metadata Files
+
+The server supports creating external (as opposed to embedded) metadata files. With this, the metadata is written to a separate file from the comic. The contents are identical to the embedded file, but are just externally maintained.
+
+To enable this feature, go to **Configuration** -> **Library** and make sure the **Create external metadata files for each comic** feature is checked.
+
+In addition, if the **Do not create or update internal metadata files** will not create or change any existing embedded metadata file. If an external one is found, its data will take precedence over the embedded file's contents.
